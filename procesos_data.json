@@ -6488,18 +6488,18 @@
   {
     "comunidad": "San Cayetano",
     "municipio": "San Luis de la Paz",
-    "total": 26,
+    "total": 27,
     "last_activity": "2026-10-10",
     "first_activity": "2024-06-27",
     "days_since": -145,
-    "acts_3m": 13,
-    "acts_6m": 15,
+    "acts_3m": 14,
+    "acts_6m": 16,
     "primary_clase": "Educación",
     "clase_counts": {
       "Cosecha de Agua de Lluvia": 1,
       "Sanitarios Secos": 6,
       "Educación": 16,
-      "Vinculación": 2,
+      "Vinculación": 3,
       "Filtros": 1
     },
     "latest_stas_phase": "",
@@ -6540,6 +6540,24 @@
         "item": "",
         "colaborador": "CUVAPAS",
         "links": []
+      },
+      {
+        "fecha": "2026-09-04",
+        "categoria": "Foro Ciudadano- Encuentro Campesino",
+        "clase": "Vinculación",
+        "notas": "Foro Ciudadano Encuentro campesino de calidad del agua por el Agua y la Vida (FCCA) convocado por la Hermandad de la Cuenca en San Cayetano, San Luis de la Paz: incluyendo 7 mesas temáticas (montañas de agua) y ponentes sobre Calidad del Agua-CDA, Estudio de Salud-INSP y Organización comunitaria-CUVAPAS",
+        "facilitador": "Casilda",
+        "acompanantes": "Sujeto Colectivo",
+        "personas": null,
+        "fase": "",
+        "item": "",
+        "colaborador": "Hermandad de la cuenca",
+        "links": [
+          {
+            "tipo": "foto",
+            "url": "https://photos.app.goo.gl/VuGAM5sPR7oVW4gx8"
+          }
+        ]
       },
       {
         "fecha": "2026-06-16",
